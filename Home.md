@@ -15,14 +15,14 @@ While the documentation is actively being developed, we're committed to providin
   - Ensures seamless integration across all system components
 
 ### AI Specialists
-- **[Name]** - AI Research Lead
+- **Reda Elkate** - AI Research Lead
   - Drives innovation in our AI implementations
   
-- **[Name]** - AI Model Architect
+- **Mouad en-nassiry** - AI Model Architect
   - Focuses on model optimization and performance
   - Develops and maintains our AI infrastructure
   
-- **[Name]** - AI Integration Specialist
+- **Salim Elmardi** - AI Integration Specialist
   - Bridges AI solutions with platform functionality
   - Ensures smooth deployment of AI features
 
